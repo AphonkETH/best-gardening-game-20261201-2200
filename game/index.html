@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira's Meadow — a gardening game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/garden.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🌻 Mira's Meadow</div>
+  <div class="stat"><span id="coins">40 coins</span></div>
+  <div class="stat"><span id="dayLabel">Day 1</span></div>
+  <div class="stat"><span id="seasonLabel">Spring</span></div>
+  <div class="stat"><span id="weatherLabel">☀ Sunny</span></div>
+  <div class="festival">
+    <div class="festival-track"><div id="festivalBar" class="festival-fill"></div></div>
+    <span id="festivalText">Harvest Festival (day 30): 40/500 coins</span>
+  </div>
+  <div class="stat mode"><span id="modeLabel">Story · 4 seasons</span></div>
+  <button id="muteBtn" class="mini-btn">🔊 Sound</button>
+</header>
+
+<main class="layout">
+  <section class="garden-wrap">
+    <canvas id="gardenCanvas" width="840" height="620"></canvas>
+    <div class="garden-help">Click a bed to use the selected tool · Keys 1–4 pick a tool · Space ends the day</div>
+  </section>
+
+  <aside class="sidebar">
+    <section class="panel">
+      <h2>📅 Season calendar</h2>
+      <div id="calendar" class="calendar"></div>
+    </section>
+
+    <section class="panel">
+      <h2>🌱 Seeds — click to plant</h2>
+      <div id="seedList" class="seed-list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>🧺 Harvest basket</h2>
+      <div id="harvestList" class="harvest-list"></div>
+      <button id="sellBtn" class="sell-btn">Sell harvest</button>
+    </section>
+
+    <section class="panel">
+      <h2>🏆 Goals</h2>
+      <div id="goalList" class="goal-list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>🧰 Tools</h2>
+      <div id="toolBelt" class="tool-belt"></div>
+    </section>
+  </aside>
+</main>
+
+<footer class="bottombar">
+  <div id="message" class="message">Welcome to Mira’s Meadow!</div>
+  <button id="endDayBtn" class="end-day-btn">🌙 End day (Space)</button>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

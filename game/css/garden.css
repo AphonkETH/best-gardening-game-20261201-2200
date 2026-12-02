@@ -1,0 +1,126 @@
+/* Mira's Meadow — page and panel styles. The beds stay the hero: the
+   panels are tidy, warm and quiet so the garden does the talking. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #eef5e6;
+  color: #2e3d2a;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px;
+  background: #2e5d33;
+  color: #fff;
+  flex-wrap: wrap;
+}
+.brand { font-size: 22px; font-weight: bold; }
+.stat {
+  background: rgba(255,255,255,0.14);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 14px;
+}
+.festival { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 260px; }
+.festival-track {
+  flex: 1;
+  height: 10px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.festival-fill { height: 100%; background: #ffd60a; width: 8%; }
+.festival span { font-size: 13px; white-space: nowrap; }
+.mini-btn {
+  background: rgba(255,255,255,0.16);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.layout { display: flex; gap: 14px; padding: 10px 18px; align-items: flex-start; }
+.garden-wrap { flex: 0 0 auto; }
+#gardenCanvas {
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(46, 93, 51, 0.25);
+  background: #cdebb0;
+}
+.garden-help { margin-top: 6px; font-size: 12px; color: #5a6b52; }
+.sidebar { flex: 1; min-width: 300px; display: flex; flex-direction: column; gap: 6px; }
+.panel {
+  background: #fffdf6;
+  border: 1px solid #d8e2c8;
+  border-radius: 12px;
+  padding: 6px 10px;
+}
+.panel h2 { margin: 0 0 4px; font-size: 14px; color: #2e5d33; }
+.calendar { display: flex; gap: 6px; }
+.cal-season {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 2px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.cal-season.current { background: #fff3b0; outline: 2px solid #f2c14e; }
+.cal-season b { font-size: 11px; }
+.cal-dots { display: flex; gap: 1px; flex-wrap: wrap; justify-content: center; max-width: 78px; }
+.cal-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #dfe8d2; border: 1px solid #b9c9a4;
+}
+.cal-dot.done { background: #7ed957; }
+.cal-dot.today { background: #ffd60a; outline: 2px solid #e0a92e; }
+.seed-list, .harvest-list { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 8px; }
+.goal-list { display: flex; flex-direction: column; gap: 3px; }
+.seed-row, .harvest-row, .goal-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.seed-row:hover { background: #f2f7e8; }
+.seed-row.selected { background: #e3f2d5; outline: 2px solid #7ed957; }
+.seed-dot { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 auto; }
+.seed-name { flex: 1; }
+.seed-name i { font-style: normal; color: #7a8a72; font-size: 11px; }
+.seed-count { font-weight: bold; }
+.buy-btn {
+  background: #2e5d33; color: #fff; border: none;
+  border-radius: 6px; padding: 4px 8px; cursor: pointer; font-size: 12px;
+}
+.buy-btn:disabled { background: #b9c9a4; cursor: default; }
+.empty-note { font-size: 13px; color: #7a8a72; padding: 4px 8px; }
+.sell-btn {
+  margin-top: 6px; width: 100%;
+  background: #f4841e; color: #fff; border: none;
+  border-radius: 8px; padding: 6px; cursor: pointer; font-size: 14px;
+}
+.sell-btn:disabled { background: #d8c9b8; cursor: default; }
+.goal-row { justify-content: space-between; cursor: default; }
+.goal-row.done { color: #2e7d32; }
+.tool-belt { display: flex; gap: 6px; flex-wrap: wrap; }
+.tool-btn {
+  background: #eef5e6; border: 2px solid #b9c9a4; border-radius: 8px;
+  padding: 6px 8px; cursor: pointer; font-size: 13px;
+}
+.tool-btn.active { background: #ffd60a; border-color: #e0a92e; }
+.bottombar {
+  display: flex; align-items: center; gap: 14px;
+  padding: 8px 18px 10px;
+}
+.message { flex: 1; font-size: 15px; color: #3c5238; }
+.end-day-btn {
+  background: #2e5d33; color: #fff; border: none; border-radius: 10px;
+  padding: 12px 22px; cursor: pointer; font-size: 16px;
+}
